@@ -2291,7 +2291,7 @@
             "number": 144,
             "color_identity": "R",
             "cost": "{R}",
-            "rules_text": "Fang of the Pale Thorn can't block.\nWhenever Fang of the Pale Thorn attacks, exile the top card of your library.\nWhen Fang of the Pale Thorn dies, you may play a exiled with it until the end of your next turn.",
+            "rules_text": "Fang of the Pale Thorn can't block.\nWhenever Fang of the Pale Thorn attacks, exile the top card of your library.\nWhen Fang of the Pale Thorn dies, you may play a card exiled with it until the beginning of your next end step.",
             "flavor_text": "[i][/i]",
             "pt": "2/1",
             "special_text": "",
@@ -2301,7 +2301,7 @@
             "artist": "Thai Thanh",
             "play_rate": 155,
             "signature": "",
-            "word_count": 40
+            "word_count": 42
         },
         {
             "card_name": "Fellhorn Enforcer",
@@ -3926,7 +3926,7 @@
             "set": "TWI",
             "loyalty": "",
             "artist": "Ryan Anelowe",
-            "play_rate": 1642,
+            "play_rate": 1644,
             "signature": "",
             "word_count": 0
         },
@@ -3947,7 +3947,7 @@
             "set": "TWI",
             "loyalty": "",
             "artist": "Marc Magiliari",
-            "play_rate": 1642,
+            "play_rate": 1644,
             "signature": "",
             "word_count": 0
         },
@@ -5627,7 +5627,7 @@
             "set": "TWI",
             "loyalty": "",
             "artist": "Yongkun X",
-            "play_rate": 2340,
+            "play_rate": 2339,
             "signature": "",
             "word_count": 0
         },
@@ -5648,7 +5648,7 @@
             "set": "TWI",
             "loyalty": "",
             "artist": "Winking Studios",
-            "play_rate": 2340,
+            "play_rate": 2339,
             "signature": "",
             "word_count": 0
         },
