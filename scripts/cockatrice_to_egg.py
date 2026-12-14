@@ -201,7 +201,7 @@ def pull_all_images(play_rate_table, signature_table):
 					#urllib.request.urlretrieve(f"https://raw.githubusercontent.com/rudyards/Revolution-Manifesto/refs/heads/main/frontend/public/cards/{setcodes[i]}/{fetchnumber}.jpg".replace(" ", "%20"), cardfilename)
 					urllib.request.urlretrieve(f"https://raw.githubusercontent.com/cajunwritescode/Revolution/refs/heads/main/img/{setcodes[i]}/{fetchnumber}.jpg".replace(" ", "%20"), cardfilename)
 				setcards[i].append(c)
-		#print(f"Avg word count of {setcodes[i]}: {sum([c.word_count for c in setcards[i]])/len(cards)}")
+		print(f"Avg word count of {setcodes[i]}: {sum([c.word_count for c in setcards[i]])/len(cards)}")
 
 	"""
 	<card>
@@ -351,6 +351,8 @@ def pull_all_images(play_rate_table, signature_table):
 	[
 	"""
 
+	#print(play_rate_table)
+
 	for i in range(num_sets):
 		print(f"Writing json for {setcodes[i]}")
 		formatstring = "eternal"
@@ -413,6 +415,8 @@ def pull_all_images(play_rate_table, signature_table):
 
 		for card in setcards[i]:
 			#print(card.card_name)
+			#if card.card_name in play_rate_table:
+			#	print(play_rate_table[card.card_name])
 
 			play_rate = 0
 			if card.card_name in play_rate_table:

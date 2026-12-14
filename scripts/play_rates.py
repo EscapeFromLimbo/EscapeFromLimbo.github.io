@@ -51,13 +51,15 @@ def get_play_rates():
 		setsSeen = []
 		totalDecks = 0
 
+		#print(r.content)
+
 		tourneyName = str(r.content).split("\"longName\":\"")[1].split("\"")[0]
 		print(tourneyName)
 		if tourneyURL.endswith("_04") or tourneyURL.endswith("_08") or tourneyURL.endswith("_12"):
 			print("Nonstandard GP, skipping")
 			continue
 
-		deckData = str(r.content).split("\"players\"")[1].split("\"playerIDs\"")[0].split("username\":\"")[1:]
+		deckData = str(r.content).split("\"players\"")[1].split("\"pairing\"")[0].split("username\":\"")[1:]
 		#if "Thraben" in tourneyName:
 		#	print(deckData)
 		deckTable = {}
@@ -98,7 +100,7 @@ def get_play_rates():
 				if deckHasCards:
 					totalDecks += 1
 			else:
-				cards = deck.split("\"decks\":")[1:]
+				cards = deck.split("{\"decks\":")[1:]
 				deckTable[playerName] = []
 				
 				deckHasCards = False
@@ -121,8 +123,10 @@ def get_play_rates():
 						cardMainCount[cardName] = 0
 					if cardName.replace("\\", "") not in cardSignatures:
 						cardSignatures[cardName.replace("\\", "")] = playerName.replace("\\", "")
+						cardSignatures[cardName.replace("\\", "").split("//")[0]] = playerName.replace("\\", "")
 					if cardSignatures[cardName.replace("\\", "")] != playerName.replace("\\", ""):
 						cardSignatures[cardName.replace("\\", "")] = ""
+						cardSignatures[cardName.replace("\\", "").split("//")[0]] = ""
 					cardMainCount[cardName] += copiesMain
 					if cardName not in cardSideCount:
 						cardSideCount[cardName] = 0
@@ -154,19 +158,20 @@ def get_play_rates():
 				setTotalDecks[setCodeOrder[firstSetIndex + i]] += totalDecks
 		grandTotalDecks += totalDecks
 
-		playerData = str(r.content).split("\"leaderboard\"")[1].split("playerSwissLine")[0].split("],[")
+		playerData = str(r.content).split("\"breakers\"")[1].split("\"order\"")[0].split("\"gpWin\"")
 		#print(playerData)
 		playerTable = {}
 		for player in playerData:
-			playerName = player.split(",")[1].replace("\"", "")
-			playerID = player.split(",")[9].split("]")[0].replace("\"", "")
-			playerTable[playerID] = playerName.lower().replace("_", "")
-			#print(f"player {playerName} has ID {playerID}")
+			if "username" in player:
+				playerName = player.split("\":{\"username\":\"")[1].split("\"")[0].replace("\"", "")
+				playerID = player.split("\":{\"username\":\"")[0].split("\"")[-1].replace("\"", "")
+				playerTable[playerID] = playerName.lower().replace("_", "")
+				#print(f"player {playerName} has ID {playerID}")
 		playerTable[str(r.content).split("const bye = \"")[1].split("\"")[0]] = "Bye"
 
 		#if "Shigane" in tourneyName:
 		#	print(deckTable)
-		matchData = str(r.content).split("\"matches\"")[1].split("\"players\"")[0]
+		matchData = str(r.content).split("\"matches\":[{")[1].split("\"breakers\"")[0]
 		#print(matchData)
 		matchData = matchData.split("\"p\"")
 
@@ -228,14 +233,21 @@ def get_play_rates():
 		#	print(cardMainCount[cardName] + cardSideCount[cardName])
 		totalPossibleDecks = 0
 		desanName = cardName.replace("\\", "")
+		splitName = desanName
+		if "//" in desanName:
+			splitName = splitName.split("//")[0]
 		for setCode in cardSets[cardName]:
 			totalPossibleDecks += setTotalDecks[setCode]
 			#if "A Journey" in cardName:
 			#	print(f"set {setCode} adds {setTotalDecks[setCode]}")
 		if totalPossibleDecks == 0:
 			cardPlayRates[desanName] = 0
+			cardPlayRates[splitName] = 0
 		elif len(cardSets[cardName]) > 10:
 			cardPlayRates[desanName] = int(1000 * (cardMainCount[cardName] + cardSideCount[cardName]) / grandTotalDecks)
+			cardPlayRates[splitName] = int(1000 * (cardMainCount[cardName] + cardSideCount[cardName]) / grandTotalDecks)
 		else:
 			cardPlayRates[desanName] = int(1000 * (cardMainCount[cardName] + cardSideCount[cardName]) / totalPossibleDecks)
+			cardPlayRates[splitName] = int(1000 * (cardMainCount[cardName] + cardSideCount[cardName]) / totalPossibleDecks)
+		#print(f"Card {desanName} has play rate {cardPlayRates[desanName]}")
 	return cardPlayRates, cardSignatures
