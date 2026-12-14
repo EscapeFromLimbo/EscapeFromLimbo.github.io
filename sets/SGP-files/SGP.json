@@ -1,12 +1,12 @@
 ﻿{
     "name": "Stirrings in Goldport",
-    "formats": "eternal,standard,planechase,future",
+    "formats": "eternal,future,standard,planechase",
     "trimmed": "y",
     "image_type": "jpg",
     "cards": [
         {
             "card_name": "A Hole in the Sky",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "G",
             "rarity": "common",
             "type": "Instant",
@@ -27,7 +27,7 @@
         },
         {
             "card_name": "A World Worth Fighting For",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "R",
             "rarity": "mythic",
             "type": "Enchantment",
@@ -48,7 +48,7 @@
         },
         {
             "card_name": "Adaptive Lieutenant",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "U",
             "rarity": "uncommon",
             "type": "Artifact Creature \u2014 Construct Detective",
@@ -69,7 +69,7 @@
         },
         {
             "card_name": "Analytic Processor",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "G",
             "rarity": "uncommon",
             "type": "Artifact Creature \u2014 Construct Detective",
@@ -90,7 +90,7 @@
         },
         {
             "card_name": "Ancestral Voidstone",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "U",
             "rarity": "uncommon",
             "type": "Artifact",
@@ -111,7 +111,7 @@
         },
         {
             "card_name": "Ancient Carapace",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "common",
             "type": "Creature \u2014 Eldrazi",
@@ -132,7 +132,7 @@
         },
         {
             "card_name": "Ancient Stirrings",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag playable",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag playable",
             "color": "G",
             "rarity": "uncommon",
             "type": "Sorcery",
@@ -153,7 +153,7 @@
         },
         {
             "card_name": "Archaeologists' Atrium",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag cube\n!tag staple\n!tag playable",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag cube\n!tag staple\n!tag playable",
             "color": "",
             "rarity": "uncommon",
             "type": "Land",
@@ -174,7 +174,7 @@
         },
         {
             "card_name": "Artillery Commander",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "WR",
             "rarity": "uncommon",
             "type": "Artifact Creature \u2014 Construct",
@@ -195,7 +195,7 @@
         },
         {
             "card_name": "Ashen Ravager",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag staple\n!tag playable",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag staple\n!tag playable",
             "color": "R",
             "rarity": "uncommon",
             "type": "Creature \u2014 Wolf",
@@ -216,7 +216,7 @@
         },
         {
             "card_name": "Aspiring Artisan",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag cube",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag cube",
             "color": "W",
             "rarity": "uncommon",
             "type": "Creature \u2014 Human Artificer",
@@ -237,7 +237,7 @@
         },
         {
             "card_name": "Astrum Weaver",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "rare",
             "type": "Creature \u2014 Eldrazi Spider",
@@ -258,7 +258,7 @@
         },
         {
             "card_name": "Aviary Whisperer",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "U",
             "rarity": "common",
             "type": "Creature \u2014 Human Bird Wizard",
@@ -279,7 +279,7 @@
         },
         {
             "card_name": "Awestruck Navigator",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "W",
             "rarity": "common",
             "type": "Creature \u2014 Human Pilot",
@@ -300,7 +300,7 @@
         },
         {
             "card_name": "Awoken Cordillera",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag cube",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag cube",
             "color": "G",
             "rarity": "rare",
             "type": "Creature \u2014 Eldrazi",
@@ -321,7 +321,7 @@
         },
         {
             "card_name": "Barksplitter Colossus",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "G",
             "rarity": "common",
             "type": "Creature \u2014 Elemental Horror",
@@ -342,7 +342,7 @@
         },
         {
             "card_name": "Bear Witness",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "rare",
             "type": "Sorcery",
@@ -363,7 +363,7 @@
         },
         {
             "card_name": "Bender of Will",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "rare",
             "type": "Creature \u2014 Eldrazi",
@@ -384,7 +384,7 @@
         },
         {
             "card_name": "Billowing Weftraker",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "uncommon",
             "type": "Creature \u2014 Eldrazi",
@@ -405,7 +405,7 @@
         },
         {
             "card_name": "Bitten By the Void",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "G",
             "rarity": "uncommon",
             "type": "Instant",
@@ -426,7 +426,7 @@
         },
         {
             "card_name": "Black Site Asylum",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "U",
             "rarity": "common",
             "type": "Artifact \u2014 Clue",
@@ -447,7 +447,7 @@
         },
         {
             "card_name": "Black Site Enhancer",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "WU",
             "rarity": "uncommon",
             "type": "Creature \u2014 Human Scientist",
@@ -468,7 +468,7 @@
         },
         {
             "card_name": "Blinding Aperture",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag cube",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag cube",
             "color": "",
             "rarity": "rare",
             "type": "Artifact \u2014 Equipment",
@@ -489,7 +489,7 @@
         },
         {
             "card_name": "Blinding Immolation",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "R",
             "rarity": "common",
             "type": "Instant",
@@ -510,7 +510,7 @@
         },
         {
             "card_name": "Blistering Sunseeker",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag playable",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag playable",
             "color": "R",
             "rarity": "rare",
             "type": "Artifact Creature \u2014 Construct",
@@ -531,7 +531,7 @@
         },
         {
             "card_name": "Bolton, Wharf Administrator",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag playable",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag playable",
             "color": "W",
             "rarity": "rare",
             "type": "Legendary Creature \u2014 Human Advisor",
@@ -552,7 +552,7 @@
         },
         {
             "card_name": "Bone Shards_SGP",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag cube\n!tag playable",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag cube\n!tag playable",
             "color": "B",
             "rarity": "common",
             "type": "Sorcery",
@@ -573,7 +573,7 @@
         },
         {
             "card_name": "Boulevard Ambusher",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "B",
             "rarity": "uncommon",
             "type": "Creature \u2014 Eldrazi Wurm",
@@ -594,7 +594,7 @@
         },
         {
             "card_name": "Brazen Sootbellow",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "R",
             "rarity": "uncommon",
             "type": "Artifact Creature \u2014 Dragon",
@@ -615,7 +615,7 @@
         },
         {
             "card_name": "Brineborn Underlings",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "U",
             "rarity": "common",
             "type": "Creature \u2014 Merfolk Horror",
@@ -636,7 +636,7 @@
         },
         {
             "card_name": "Bronzeglade Peaks",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "common",
             "type": "Land",
@@ -657,7 +657,7 @@
         },
         {
             "card_name": "Burgeoning Amalgam",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag playable",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag playable",
             "color": "",
             "rarity": "rare",
             "type": "Creature \u2014 Eldrazi",
@@ -678,7 +678,7 @@
         },
         {
             "card_name": "Cabaret Seductress",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "W",
             "rarity": "common",
             "type": "Creature \u2014 Human Bard",
@@ -699,7 +699,7 @@
         },
         {
             "card_name": "Careening Steam Engine",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "R",
             "rarity": "uncommon",
             "type": "Artifact",
@@ -720,7 +720,7 @@
         },
         {
             "card_name": "Cataclysm Constable",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "G",
             "rarity": "uncommon",
             "type": "Creature \u2014 Human Detective",
@@ -741,7 +741,7 @@
         },
         {
             "card_name": "Cataract Valley",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "common",
             "type": "Land",
@@ -762,7 +762,7 @@
         },
         {
             "card_name": "Chorus of the Severed",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "common",
             "type": "Creature \u2014 Eldrazi",
@@ -783,7 +783,7 @@
         },
         {
             "card_name": "Cinder Fanatic",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "R",
             "rarity": "uncommon",
             "type": "Creature \u2014 Human Rogue",
@@ -804,7 +804,7 @@
         },
         {
             "card_name": "Cliffrest Tributary",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "common",
             "type": "Land",
@@ -825,7 +825,7 @@
         },
         {
             "card_name": "Collaborate",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "U",
             "rarity": "common",
             "type": "Sorcery",
@@ -846,7 +846,7 @@
         },
         {
             "card_name": "Compelled to Die",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag playable",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag playable",
             "color": "B",
             "rarity": "common",
             "type": "Sorcery",
@@ -867,7 +867,7 @@
         },
         {
             "card_name": "Concerning Discoveries",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "UG",
             "rarity": "uncommon",
             "type": "Enchantment",
@@ -888,7 +888,7 @@
         },
         {
             "card_name": "Confidential Science",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "G",
             "rarity": "uncommon",
             "type": "Enchantment",
@@ -909,7 +909,7 @@
         },
         {
             "card_name": "Corpse Inspector",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "B",
             "rarity": "uncommon",
             "type": "Creature \u2014 Human Cleric",
@@ -930,7 +930,7 @@
         },
         {
             "card_name": "Corrupted Hedron",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "common",
             "type": "Artifact \u2014 Clue",
@@ -951,7 +951,7 @@
         },
         {
             "card_name": "Crimson Gladeguard",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "R",
             "rarity": "common",
             "type": "Creature \u2014 Beast Warlock",
@@ -972,7 +972,7 @@
         },
         {
             "card_name": "Croak",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "B",
             "rarity": "uncommon",
             "type": "Instant",
@@ -993,7 +993,7 @@
         },
         {
             "card_name": "Cruel Patrician",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "B",
             "rarity": "common",
             "type": "Creature \u2014 Human Noble",
@@ -1014,7 +1014,7 @@
         },
         {
             "card_name": "Curious Botanist",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag cube\n!tag staple\n!tag playable",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag cube\n!tag staple\n!tag playable",
             "color": "G",
             "rarity": "rare",
             "type": "Artifact Creature \u2014 Construct",
@@ -1035,7 +1035,7 @@
         },
         {
             "card_name": "Darkwood Guerrillas",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag cube\n!tag staple\n!tag playable",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag cube\n!tag staple\n!tag playable",
             "color": "WR",
             "rarity": "rare",
             "type": "Artifact Creature \u2014 Construct Soldier",
@@ -1056,7 +1056,7 @@
         },
         {
             "card_name": "Deathscorn Apostle",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "R",
             "rarity": "rare",
             "type": "Creature \u2014 Human Cleric",
@@ -1077,7 +1077,7 @@
         },
         {
             "card_name": "Deep Cover Prowler",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag cube\n!tag staple\n!tag playable",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag cube\n!tag staple\n!tag playable",
             "color": "G",
             "rarity": "rare",
             "type": "Creature \u2014 Human Eldrazi Detective",
@@ -1098,7 +1098,7 @@
         },
         {
             "card_name": "Deepwater Whispers",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "U",
             "rarity": "uncommon",
             "type": "Sorcery",
@@ -1119,7 +1119,7 @@
         },
         {
             "card_name": "Devonia, Lost Ministrix",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag cube\n!tag playable",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag cube\n!tag playable",
             "color": "U",
             "rarity": "rare",
             "type": "Legendary Creature \u2014 Eldrazi Advisor",
@@ -1140,7 +1140,7 @@
         },
         {
             "card_name": "Discerning Patron",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "WB",
             "rarity": "uncommon",
             "type": "Creature \u2014 Human Noble",
@@ -1161,7 +1161,7 @@
         },
         {
             "card_name": "Discordant Maw",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "G",
             "rarity": "common",
             "type": "Creature \u2014 Eldrazi",
@@ -1182,7 +1182,7 @@
         },
         {
             "card_name": "Dissenter Colossus",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag playable",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag playable",
             "color": "B",
             "rarity": "uncommon",
             "type": "Artifact Creature \u2014 Construct",
@@ -1203,7 +1203,7 @@
         },
         {
             "card_name": "Diviner of Relics",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "U",
             "rarity": "common",
             "type": "Creature \u2014 Human Advisor",
@@ -1224,7 +1224,7 @@
         },
         {
             "card_name": "Donnybrook",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag cube\n!tag staple\n!tag playable",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag cube\n!tag staple\n!tag playable",
             "color": "G",
             "rarity": "common",
             "type": "Sorcery",
@@ -1245,7 +1245,7 @@
         },
         {
             "card_name": "Dusk Vantage",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "common",
             "type": "Land",
@@ -1266,7 +1266,7 @@
         },
         {
             "card_name": "Eccentric Geneticist",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag staple\n!tag playable",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag staple\n!tag playable",
             "color": "G",
             "rarity": "mythic",
             "type": "Creature \u2014 Human Scientist",
@@ -1287,7 +1287,7 @@
         },
         {
             "card_name": "Efraim, High Alderman",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "WB",
             "rarity": "mythic",
             "type": "Legendary Creature \u2014 Human Advisor",
@@ -1308,7 +1308,7 @@
         },
         {
             "card_name": "Ego Devourer",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "U",
             "rarity": "uncommon",
             "type": "Creature \u2014 Shapeshifter",
@@ -1329,7 +1329,7 @@
         },
         {
             "card_name": "Elden Crucible",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "W",
             "rarity": "common",
             "type": "Artifact",
@@ -1350,7 +1350,7 @@
         },
         {
             "card_name": "Eldritch Growth",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "G",
             "rarity": "uncommon",
             "type": "Sorcery",
@@ -1371,7 +1371,7 @@
         },
         {
             "card_name": "Eldritch Rebuttal",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag staple\n!tag playable",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag staple\n!tag playable",
             "color": "U",
             "rarity": "common",
             "type": "Instant",
@@ -1392,7 +1392,7 @@
         },
         {
             "card_name": "Elite Reserve",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "B",
             "rarity": "uncommon",
             "type": "Creature \u2014 Human Soldier",
@@ -1413,7 +1413,7 @@
         },
         {
             "card_name": "Emrakul, the Sky Sundered",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "mythic",
             "type": "Legendary Creature \u2014 Eldrazi",
@@ -1434,7 +1434,7 @@
         },
         {
             "card_name": "Emrakul's Conscriptor",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "rare",
             "type": "Creature \u2014 Eldrazi",
@@ -1455,7 +1455,7 @@
         },
         {
             "card_name": "Endward Harbinger",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "uncommon",
             "type": "Creature \u2014 Eldrazi Angel",
@@ -1476,7 +1476,7 @@
         },
         {
             "card_name": "Enraptured Talespinner",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "UR",
             "rarity": "uncommon",
             "type": "Creature \u2014 Human Scholar",
@@ -1497,7 +1497,7 @@
         },
         {
             "card_name": "Esme, Lost to Avarice",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag cube",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag cube",
             "color": "B",
             "rarity": "rare",
             "type": "Legendary Creature \u2014 Human Warlock",
@@ -1518,7 +1518,7 @@
         },
         {
             "card_name": "Essence Ripper",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "UB",
             "rarity": "rare",
             "type": "Creature \u2014 Zombie Warlock",
@@ -1539,7 +1539,7 @@
         },
         {
             "card_name": "Esteemed Falconress",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "W",
             "rarity": "common",
             "type": "Creature \u2014 Human Noble",
@@ -1560,7 +1560,7 @@
         },
         {
             "card_name": "Eternity Takes",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "uncommon",
             "type": "Instant",
@@ -1581,7 +1581,7 @@
         },
         {
             "card_name": "Ether Joyride",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "W",
             "rarity": "uncommon",
             "type": "Sorcery",
@@ -1602,7 +1602,7 @@
         },
         {
             "card_name": "Evelline, Ark of Salvation",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "W",
             "rarity": "rare",
             "type": "Legendary Artifact \u2014 Vehicle",
@@ -1623,7 +1623,7 @@
         },
         {
             "card_name": "Exander, Half-Forgotten",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "BR",
             "rarity": "rare",
             "type": "Legendary Creature \u2014 Human Warlock",
@@ -1644,7 +1644,7 @@
         },
         {
             "card_name": "Eyekissed Invoker",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "R",
             "rarity": "common",
             "type": "Creature \u2014 Human Warlock",
@@ -1665,7 +1665,7 @@
         },
         {
             "card_name": "Faculty of Engineering",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "W",
             "rarity": "uncommon",
             "type": "Artifact",
@@ -1686,7 +1686,7 @@
         },
         {
             "card_name": "Fade",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag cube\n!tag staple\n!tag playable",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag cube\n!tag staple\n!tag playable",
             "color": "U",
             "rarity": "uncommon",
             "type": "Instant",
@@ -1707,7 +1707,7 @@
         },
         {
             "card_name": "Falconskin Augmentation",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "W",
             "rarity": "common",
             "type": "Instant",
@@ -1728,7 +1728,7 @@
         },
         {
             "card_name": "Fateblur Cloak",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "uncommon",
             "type": "Artifact \u2014 Equipment",
@@ -1749,7 +1749,7 @@
         },
         {
             "card_name": "Fathomless Invocations",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "B",
             "rarity": "rare",
             "type": "Sorcery",
@@ -1770,7 +1770,7 @@
         },
         {
             "card_name": "First Responders",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "G",
             "rarity": "common",
             "type": "Creature \u2014 Human Detective",
@@ -1791,7 +1791,7 @@
         },
         {
             "card_name": "Flagship Auto-Enforcer",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "W",
             "rarity": "uncommon",
             "type": "Artifact Creature \u2014 Construct",
@@ -1812,7 +1812,7 @@
         },
         {
             "card_name": "Flamerush",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag staple\n!tag playable",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag staple\n!tag playable",
             "color": "R",
             "rarity": "uncommon",
             "type": "Instant",
@@ -1833,7 +1833,7 @@
         },
         {
             "card_name": "For All of Calloran",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "G",
             "rarity": "uncommon",
             "type": "Sorcery",
@@ -1854,7 +1854,7 @@
         },
         {
             "card_name": "For the Cause",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "R",
             "rarity": "uncommon",
             "type": "Enchantment",
@@ -1875,7 +1875,7 @@
         },
         {
             "card_name": "Forest_SGP",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag staple\n!tag playable",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag staple\n!tag playable",
             "color": "",
             "rarity": "basic",
             "type": "Basic Land \u2014 Forest",
@@ -1896,7 +1896,7 @@
         },
         {
             "card_name": "Forest Eldritch",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "basic",
             "type": "Basic Land \u2014 Forest",
@@ -1917,7 +1917,7 @@
         },
         {
             "card_name": "Forge in Anguish",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "R",
             "rarity": "common",
             "type": "Instant",
@@ -1938,7 +1938,7 @@
         },
         {
             "card_name": "Formless Scape",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "G",
             "rarity": "common",
             "type": "Enchantment \u2014 Aura",
@@ -1959,7 +1959,7 @@
         },
         {
             "card_name": "Friede, Weave Dancer",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "U",
             "rarity": "rare",
             "type": "Legendary Creature \u2014 Human Bard",
@@ -1980,7 +1980,7 @@
         },
         {
             "card_name": "Frossenhold Walker",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "U",
             "rarity": "common",
             "type": "Artifact Creature \u2014 Construct",
@@ -2001,7 +2001,7 @@
         },
         {
             "card_name": "Game Hunters",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "G",
             "rarity": "common",
             "type": "Creature \u2014 Human Ranger",
@@ -2022,7 +2022,7 @@
         },
         {
             "card_name": "Gaunt Transient",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "B",
             "rarity": "common",
             "type": "Creature \u2014 Goblin Horror",
@@ -2043,7 +2043,7 @@
         },
         {
             "card_name": "Gene Recombinators",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "G",
             "rarity": "uncommon",
             "type": "Creature \u2014 Human Scientist",
@@ -2064,7 +2064,7 @@
         },
         {
             "card_name": "Gloamveil Trackers",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag cube\n!tag staple\n!tag playable",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag cube\n!tag staple\n!tag playable",
             "color": "G",
             "rarity": "mythic",
             "type": "Creature \u2014 Human Dog Detective",
@@ -2085,7 +2085,7 @@
         },
         {
             "card_name": "Gloompool Heron",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "U",
             "rarity": "common",
             "type": "Creature \u2014 Bird",
@@ -2106,7 +2106,7 @@
         },
         {
             "card_name": "Grand Awakening",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "RG",
             "rarity": "mythic",
             "type": "Sorcery",
@@ -2127,7 +2127,7 @@
         },
         {
             "card_name": "Grand Triarch",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "W",
             "rarity": "mythic",
             "type": "Creature \u2014 Eldrazi",
@@ -2148,7 +2148,7 @@
         },
         {
             "card_name": "Greytide Specter",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "UB",
             "rarity": "mythic",
             "type": "Creature \u2014 Eldrazi Specter",
@@ -2169,7 +2169,7 @@
         },
         {
             "card_name": "Hall of Innovation",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "uncommon",
             "type": "Land",
@@ -2190,7 +2190,7 @@
         },
         {
             "card_name": "Harbor Inspector",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "U",
             "rarity": "uncommon",
             "type": "Creature \u2014 Human Detective",
@@ -2211,7 +2211,7 @@
         },
         {
             "card_name": "Harrowing Transformation",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "B",
             "rarity": "common",
             "type": "Instant",
@@ -2232,7 +2232,7 @@
         },
         {
             "card_name": "Harvest Tenders",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "common",
             "type": "Artifact Creature \u2014 Construct",
@@ -2253,7 +2253,7 @@
         },
         {
             "card_name": "Haunted Starlet",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag cube\n!tag staple\n!tag playable",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag cube\n!tag staple\n!tag playable",
             "color": "B",
             "rarity": "rare",
             "type": "Creature \u2014 Human Bard",
@@ -2274,7 +2274,7 @@
         },
         {
             "card_name": "Herald of Darkest Skies",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "rare",
             "type": "Creature \u2014 Eldrazi",
@@ -2295,7 +2295,7 @@
         },
         {
             "card_name": "High Sergeant Liano",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag cube",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag cube",
             "color": "W",
             "rarity": "rare",
             "type": "Legendary Creature \u2014 Human Soldier",
@@ -2316,7 +2316,7 @@
         },
         {
             "card_name": "Highforged Overseer",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag cube\n!tag playable",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag cube\n!tag playable",
             "color": "W",
             "rarity": "uncommon",
             "type": "Artifact Creature \u2014 Construct Noble",
@@ -2337,7 +2337,7 @@
         },
         {
             "card_name": "Holism Seeker",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "G",
             "rarity": "uncommon",
             "type": "Creature \u2014 Human Citizen",
@@ -2358,7 +2358,7 @@
         },
         {
             "card_name": "Ichor Winnower",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "R",
             "rarity": "rare",
             "type": "Creature \u2014 Eldrazi Cleric",
@@ -2379,7 +2379,7 @@
         },
         {
             "card_name": "Impure Creation",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "uncommon",
             "type": "Artifact Creature \u2014 Construct Horror",
@@ -2400,7 +2400,7 @@
         },
         {
             "card_name": "In Eldritch Flame",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag staple\n!tag playable",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag staple\n!tag playable",
             "color": "R",
             "rarity": "rare",
             "type": "Instant",
@@ -2421,7 +2421,7 @@
         },
         {
             "card_name": "In Strength Entwined",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "WG",
             "rarity": "uncommon",
             "type": "Enchantment",
@@ -2442,7 +2442,7 @@
         },
         {
             "card_name": "In the Nick of Time",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "U",
             "rarity": "uncommon",
             "type": "Instant",
@@ -2463,7 +2463,7 @@
         },
         {
             "card_name": "Incursive Voidmaw",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "common",
             "type": "Creature \u2014 Eldrazi",
@@ -2484,7 +2484,7 @@
         },
         {
             "card_name": "Industry Kingpins",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "W",
             "rarity": "uncommon",
             "type": "Creature \u2014 Human Noble",
@@ -2505,7 +2505,7 @@
         },
         {
             "card_name": "Inkrealm Drowner",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "uncommon",
             "type": "Creature \u2014 Eldrazi Leviathan",
@@ -2526,7 +2526,7 @@
         },
         {
             "card_name": "Inkrealm Guardian",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "rare",
             "type": "Creature \u2014 Eldrazi Leviathan",
@@ -2547,7 +2547,7 @@
         },
         {
             "card_name": "Inkwing Kite",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "UB",
             "rarity": "uncommon",
             "type": "Creature \u2014 Bird Horror",
@@ -2568,7 +2568,7 @@
         },
         {
             "card_name": "Innovation Thief",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "R",
             "rarity": "common",
             "type": "Creature \u2014 Human Rogue",
@@ -2589,7 +2589,7 @@
         },
         {
             "card_name": "Insatiate Slasher",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag cube\n!tag staple\n!tag playable",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag cube\n!tag staple\n!tag playable",
             "color": "B",
             "rarity": "rare",
             "type": "Creature \u2014 Vampire Assassin",
@@ -2610,7 +2610,7 @@
         },
         {
             "card_name": "Inspired Retrofitter",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "U",
             "rarity": "uncommon",
             "type": "Creature \u2014 Human Artificer",
@@ -2631,7 +2631,7 @@
         },
         {
             "card_name": "Inspiring Orrery",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag playable",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag playable",
             "color": "WR",
             "rarity": "uncommon",
             "type": "Artifact",
@@ -2652,7 +2652,7 @@
         },
         {
             "card_name": "Iron Triumphant",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "R",
             "rarity": "common",
             "type": "Artifact Creature \u2014 Construct",
@@ -2673,7 +2673,7 @@
         },
         {
             "card_name": "Island_SGP",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag staple\n!tag playable",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag staple\n!tag playable",
             "color": "",
             "rarity": "basic",
             "type": "Basic Land \u2014 Island",
@@ -2694,7 +2694,7 @@
         },
         {
             "card_name": "Island Eldritch",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "basic",
             "type": "Basic Land \u2014 Island",
@@ -2715,7 +2715,7 @@
         },
         {
             "card_name": "Jetfoot Greaves",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag playable",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag playable",
             "color": "W",
             "rarity": "rare",
             "type": "Artifact \u2014 Equipment Vehicle",
@@ -2736,7 +2736,7 @@
         },
         {
             "card_name": "Jettison",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "R",
             "rarity": "common",
             "type": "Sorcery",
@@ -2757,7 +2757,7 @@
         },
         {
             "card_name": "Justiciar V",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag playable",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag playable",
             "color": "WR",
             "rarity": "rare",
             "type": "Artifact Creature \u2014 Golem Soldier",
@@ -2778,7 +2778,7 @@
         },
         {
             "card_name": "Kaalham Ploughdrivers",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "G",
             "rarity": "common",
             "type": "Creature \u2014 Ox",
@@ -2799,7 +2799,7 @@
         },
         {
             "card_name": "Karsten, the Spinner",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "WB",
             "rarity": "uncommon",
             "type": "Legendary Creature \u2014 Human Advisor",
@@ -2820,7 +2820,7 @@
         },
         {
             "card_name": "Karsten's Thought Police",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "B",
             "rarity": "uncommon",
             "type": "Creature \u2014 Human Advisor",
@@ -2841,7 +2841,7 @@
         },
         {
             "card_name": "Kavalesk, the Dark Exalted",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "BR",
             "rarity": "rare",
             "type": "Legendary Creature \u2014 Zombie Warlock",
@@ -2862,7 +2862,7 @@
         },
         {
             "card_name": "Kavalesk's Reshapen",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "R",
             "rarity": "uncommon",
             "type": "Creature \u2014 Zombie Soldier",
@@ -2883,7 +2883,7 @@
         },
         {
             "card_name": "Keeper's Peninsula",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "common",
             "type": "Land",
@@ -2904,7 +2904,7 @@
         },
         {
             "card_name": "Kozilek, the Bonds Unmade",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "mythic",
             "type": "Legendary Creature \u2014 Eldrazi",
@@ -2925,7 +2925,7 @@
         },
         {
             "card_name": "Kozilek's Hexer",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "rare",
             "type": "Creature \u2014 Eldrazi Warlock",
@@ -2946,7 +2946,7 @@
         },
         {
             "card_name": "Kraz, Head Engineer",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag cube\n!tag playable",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag cube\n!tag playable",
             "color": "R",
             "rarity": "mythic",
             "type": "Legendary Creature \u2014 Goblin Artificer",
@@ -2967,7 +2967,7 @@
         },
         {
             "card_name": "Lakewatch Ruins",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "common",
             "type": "Land",
@@ -2988,7 +2988,7 @@
         },
         {
             "card_name": "Lantern in the Dark",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "uncommon",
             "type": "Creature \u2014 Eldrazi Citizen",
@@ -3004,12 +3004,12 @@
             "loyalty": "",
             "artist": "David Olson",
             "play_rate": 15,
-            "signature": "",
+            "signature": "deathmage13",
             "word_count": 14
         },
         {
             "card_name": "Lantha, Task Force Sergeant",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "UG",
             "rarity": "uncommon",
             "type": "Legendary Creature \u2014 Human Detective",
@@ -3030,7 +3030,7 @@
         },
         {
             "card_name": "Lantha's Journal",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "rare",
             "type": "Legendary Artifact \u2014 Book",
@@ -3051,7 +3051,7 @@
         },
         {
             "card_name": "Learn from Loss",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "B",
             "rarity": "common",
             "type": "Instant",
@@ -3072,7 +3072,7 @@
         },
         {
             "card_name": "Leonard, Experiment Zero",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "UG",
             "rarity": "mythic",
             "type": "Legendary Creature \u2014 Ooze Horror",
@@ -3093,7 +3093,7 @@
         },
         {
             "card_name": "Lightwire Swarm",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag cube",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag cube",
             "color": "U",
             "rarity": "mythic",
             "type": "Artifact Creature \u2014 Construct",
@@ -3114,7 +3114,7 @@
         },
         {
             "card_name": "Living Apogee",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "rare",
             "type": "Creature \u2014 Eldrazi",
@@ -3135,7 +3135,7 @@
         },
         {
             "card_name": "Lost Settlement",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "common",
             "type": "Land",
@@ -3156,7 +3156,7 @@
         },
         {
             "card_name": "Lost to Endless Scripture",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "UR",
             "rarity": "mythic",
             "type": "Enchantment",
@@ -3177,7 +3177,7 @@
         },
         {
             "card_name": "Lostlands Auspex",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "U",
             "rarity": "mythic",
             "type": "Creature \u2014 Angel Warlock",
@@ -3198,7 +3198,7 @@
         },
         {
             "card_name": "Luxuries Merchant",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "B",
             "rarity": "common",
             "type": "Creature \u2014 Human",
@@ -3219,7 +3219,7 @@
         },
         {
             "card_name": "Magma Scribe",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "R",
             "rarity": "common",
             "type": "Creature \u2014 Elemental Warlock",
@@ -3240,7 +3240,7 @@
         },
         {
             "card_name": "Malformed Initiate",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "BR",
             "rarity": "uncommon",
             "type": "Creature \u2014 Horror Warlock",
@@ -3261,7 +3261,7 @@
         },
         {
             "card_name": "Malignant Manaphage",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag staple\n!tag playable",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag staple\n!tag playable",
             "color": "U",
             "rarity": "rare",
             "type": "Creature \u2014 Eldrazi Shapeshifter",
@@ -3282,7 +3282,7 @@
         },
         {
             "card_name": "Mantle Breacher",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "common",
             "type": "Creature \u2014 Eldrazi",
@@ -3303,7 +3303,7 @@
         },
         {
             "card_name": "Marshwreck Gang",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "B",
             "rarity": "common",
             "type": "Creature \u2014 Merfolk Horror",
@@ -3324,7 +3324,7 @@
         },
         {
             "card_name": "Mastbreaker",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "U",
             "rarity": "common",
             "type": "Creature \u2014 Kraken",
@@ -3345,7 +3345,7 @@
         },
         {
             "card_name": "Mire Pathforger",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "W",
             "rarity": "common",
             "type": "Creature \u2014 Eldrazi",
@@ -3366,7 +3366,7 @@
         },
         {
             "card_name": "Moonstone Splinter",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "uncommon",
             "type": "Artifact",
@@ -3387,7 +3387,7 @@
         },
         {
             "card_name": "Mountain_SGP",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag staple\n!tag playable",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag staple\n!tag playable",
             "color": "",
             "rarity": "basic",
             "type": "Basic Land \u2014 Mountain",
@@ -3408,7 +3408,7 @@
         },
         {
             "card_name": "Mountain Eldritch",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "basic",
             "type": "Basic Land \u2014 Mountain",
@@ -3429,7 +3429,7 @@
         },
         {
             "card_name": "Mournful Matriarch",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "W",
             "rarity": "common",
             "type": "Creature \u2014 Human Noble",
@@ -3450,7 +3450,7 @@
         },
         {
             "card_name": "Mutation Investigator",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "G",
             "rarity": "uncommon",
             "type": "Creature \u2014 Human Scientist",
@@ -3471,7 +3471,7 @@
         },
         {
             "card_name": "Neon Dreams",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "R",
             "rarity": "common",
             "type": "Sorcery",
@@ -3492,7 +3492,7 @@
         },
         {
             "card_name": "Never Seen Again",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag cube\n!tag staple\n!tag playable",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag cube\n!tag staple\n!tag playable",
             "color": "W",
             "rarity": "uncommon",
             "type": "Sorcery",
@@ -3513,7 +3513,7 @@
         },
         {
             "card_name": "Nightgrasp",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "B",
             "rarity": "common",
             "type": "Instant",
@@ -3534,7 +3534,7 @@
         },
         {
             "card_name": "Nook Dagger",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "common",
             "type": "Artifact \u2014 Equipment",
@@ -3555,7 +3555,7 @@
         },
         {
             "card_name": "North District Prior",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "W",
             "rarity": "uncommon",
             "type": "Creature \u2014 Human Cleric",
@@ -3576,7 +3576,7 @@
         },
         {
             "card_name": "North Salcman Vigil",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "B",
             "rarity": "uncommon",
             "type": "Sorcery",
@@ -3597,7 +3597,7 @@
         },
         {
             "card_name": "Null Emissary",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "uncommon",
             "type": "Creature \u2014 Eldrazi Advisor",
@@ -3618,7 +3618,7 @@
         },
         {
             "card_name": "Oathbound Stalwart",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "WG",
             "rarity": "uncommon",
             "type": "Creature \u2014 Human Soldier",
@@ -3639,7 +3639,7 @@
         },
         {
             "card_name": "Obsessive Ritualist",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag cube\n!tag playable",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag cube\n!tag playable",
             "color": "BR",
             "rarity": "uncommon",
             "type": "Creature \u2014 Human Warlock",
@@ -3660,7 +3660,7 @@
         },
         {
             "card_name": "Occupation",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "R",
             "rarity": "uncommon",
             "type": "Sorcery",
@@ -3681,7 +3681,7 @@
         },
         {
             "card_name": "Old Ones Envoy",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "common",
             "type": "Creature \u2014 Eldrazi",
@@ -3702,7 +3702,7 @@
         },
         {
             "card_name": "Olmin, Triune Liaison",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "WU",
             "rarity": "rare",
             "type": "Legendary Creature \u2014 Human Advisor",
@@ -3723,7 +3723,7 @@
         },
         {
             "card_name": "Otherworldly Gyre",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag staple\n!tag playable",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag staple\n!tag playable",
             "color": "W",
             "rarity": "rare",
             "type": "Enchantment",
@@ -3744,7 +3744,7 @@
         },
         {
             "card_name": "Outlands Hamlet",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "common",
             "type": "Land",
@@ -3765,7 +3765,7 @@
         },
         {
             "card_name": "Overzealous Recon",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "G",
             "rarity": "common",
             "type": "Creature \u2014 Human Detective",
@@ -3786,7 +3786,7 @@
         },
         {
             "card_name": "Paradigm Breaker",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "rare",
             "type": "Creature \u2014 Eldrazi",
@@ -3807,7 +3807,7 @@
         },
         {
             "card_name": "Personal Wingsuit",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "common",
             "type": "Artifact \u2014 Equipment",
@@ -3828,7 +3828,7 @@
         },
         {
             "card_name": "Piecing it Together",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "U",
             "rarity": "uncommon",
             "type": "Enchantment \u2014 Aura",
@@ -3849,7 +3849,7 @@
         },
         {
             "card_name": "Plains_SGP",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag staple\n!tag playable",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag staple\n!tag playable",
             "color": "",
             "rarity": "basic",
             "type": "Basic Land \u2014 Plains",
@@ -3870,7 +3870,7 @@
         },
         {
             "card_name": "Plains Eldritch",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "basic",
             "type": "Basic Land \u2014 Plains",
@@ -3891,7 +3891,7 @@
         },
         {
             "card_name": "Population Boom",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "WG",
             "rarity": "rare",
             "type": "Enchantment",
@@ -3912,7 +3912,7 @@
         },
         {
             "card_name": "Preemption Engineer",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "R",
             "rarity": "uncommon",
             "type": "Creature \u2014 Elf Artificer",
@@ -3933,7 +3933,7 @@
         },
         {
             "card_name": "Psychic Rupture",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "UB",
             "rarity": "uncommon",
             "type": "Sorcery",
@@ -3954,7 +3954,7 @@
         },
         {
             "card_name": "Public Exhibition",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "U",
             "rarity": "common",
             "type": "Enchantment \u2014 Aura",
@@ -3975,7 +3975,7 @@
         },
         {
             "card_name": "Pyre",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "R",
             "rarity": "common",
             "type": "Sorcery",
@@ -3996,7 +3996,7 @@
         },
         {
             "card_name": "Quick and Painful",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag playable",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag playable",
             "color": "B",
             "rarity": "uncommon",
             "type": "Instant",
@@ -4017,7 +4017,7 @@
         },
         {
             "card_name": "Ravaged Eviscerator",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag playable",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag playable",
             "color": "BG",
             "rarity": "uncommon",
             "type": "Creature \u2014 Eldrazi",
@@ -4038,7 +4038,7 @@
         },
         {
             "card_name": "Reality Cusp",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag cube\n!tag playable",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag cube\n!tag playable",
             "color": "",
             "rarity": "rare",
             "type": "Land",
@@ -4059,7 +4059,7 @@
         },
         {
             "card_name": "Reality Wanes",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "common",
             "type": "Sorcery",
@@ -4080,7 +4080,7 @@
         },
         {
             "card_name": "Rend",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "common",
             "type": "Instant",
@@ -4101,7 +4101,7 @@
         },
         {
             "card_name": "Reservoir Mechan",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "common",
             "type": "Artifact Creature \u2014 Construct",
@@ -4122,7 +4122,7 @@
         },
         {
             "card_name": "Restless Summoners",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "RG",
             "rarity": "uncommon",
             "type": "Creature \u2014 Zombie Warlock",
@@ -4143,7 +4143,7 @@
         },
         {
             "card_name": "Ritual Archivist",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "R",
             "rarity": "uncommon",
             "type": "Creature \u2014 Human Advisor",
@@ -4164,7 +4164,7 @@
         },
         {
             "card_name": "Rockpile Brutes",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "W",
             "rarity": "common",
             "type": "Creature \u2014 Human Citizen",
@@ -4185,7 +4185,7 @@
         },
         {
             "card_name": "Roiling Undertow",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag cube",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag cube",
             "color": "U",
             "rarity": "rare",
             "type": "Sorcery",
@@ -4206,7 +4206,7 @@
         },
         {
             "card_name": "Rose Garden Conference",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "G",
             "rarity": "rare",
             "type": "Creature \u2014 Human Noble",
@@ -4227,7 +4227,7 @@
         },
         {
             "card_name": "Rousing Cavalier",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "W",
             "rarity": "uncommon",
             "type": "Creature \u2014 Human Soldier",
@@ -4248,7 +4248,7 @@
         },
         {
             "card_name": "Ruinate",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "G",
             "rarity": "rare",
             "type": "Sorcery",
@@ -4269,7 +4269,7 @@
         },
         {
             "card_name": "Salar, Calloran's Defiance",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "RG",
             "rarity": "rare",
             "type": "Legendary Creature \u2014 Bear",
@@ -4290,7 +4290,7 @@
         },
         {
             "card_name": "Savage Broodmother",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "G",
             "rarity": "uncommon",
             "type": "Creature \u2014 Eldrazi",
@@ -4311,7 +4311,7 @@
         },
         {
             "card_name": "Scape Surveyor",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag playable",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag playable",
             "color": "W",
             "rarity": "uncommon",
             "type": "Creature \u2014 Human Pilot",
@@ -4332,7 +4332,7 @@
         },
         {
             "card_name": "Scapebender",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "uncommon",
             "type": "Creature \u2014 Eldrazi",
@@ -4353,7 +4353,7 @@
         },
         {
             "card_name": "Scion of Insanity",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "U",
             "rarity": "rare",
             "type": "Creature \u2014 Avatar",
@@ -4374,7 +4374,7 @@
         },
         {
             "card_name": "Scour the Records",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "U",
             "rarity": "uncommon",
             "type": "Instant",
@@ -4395,7 +4395,7 @@
         },
         {
             "card_name": "Screeching Portent",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "B",
             "rarity": "common",
             "type": "Creature \u2014 Bird",
@@ -4416,7 +4416,7 @@
         },
         {
             "card_name": "Secluded Avenue",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "common",
             "type": "Land",
@@ -4437,7 +4437,7 @@
         },
         {
             "card_name": "Shambling Isle",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag cube",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag cube",
             "color": "",
             "rarity": "rare",
             "type": "Land",
@@ -4458,7 +4458,7 @@
         },
         {
             "card_name": "Shimmering Skycarp",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "W",
             "rarity": "common",
             "type": "Artifact Creature \u2014 Fish Construct",
@@ -4479,7 +4479,7 @@
         },
         {
             "card_name": "Shingle Crawler",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "B",
             "rarity": "uncommon",
             "type": "Creature \u2014 Bat Horror",
@@ -4500,7 +4500,7 @@
         },
         {
             "card_name": "Skittering Swarmlord",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "BG",
             "rarity": "rare",
             "type": "Creature \u2014 Eldrazi Spider",
@@ -4521,7 +4521,7 @@
         },
         {
             "card_name": "Sky Force Retiree",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "W",
             "rarity": "uncommon",
             "type": "Creature \u2014 Human Pilot Citizen",
@@ -4542,7 +4542,7 @@
         },
         {
             "card_name": "Sludge Trawlers",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "BG",
             "rarity": "uncommon",
             "type": "Artifact Creature \u2014 Construct",
@@ -4563,7 +4563,7 @@
         },
         {
             "card_name": "Smoldering Totems",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "rare",
             "type": "Land",
@@ -4584,7 +4584,7 @@
         },
         {
             "card_name": "Sole Survivor",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag cube\n!tag staple\n!tag playable",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag cube\n!tag staple\n!tag playable",
             "color": "B",
             "rarity": "uncommon",
             "type": "Creature \u2014 Human Citizen",
@@ -4605,7 +4605,7 @@
         },
         {
             "card_name": "Something in the Soil",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag staple\n!tag playable",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag staple\n!tag playable",
             "color": "BG",
             "rarity": "rare",
             "type": "Sorcery",
@@ -4626,7 +4626,7 @@
         },
         {
             "card_name": "Soulflame Immolator",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag staple\n!tag playable",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag staple\n!tag playable",
             "color": "B",
             "rarity": "mythic",
             "type": "Creature \u2014 Spirit Warlock",
@@ -4647,7 +4647,7 @@
         },
         {
             "card_name": "Soulrender",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "uncommon",
             "type": "Creature \u2014 Eldrazi",
@@ -4668,7 +4668,7 @@
         },
         {
             "card_name": "Soultaker Idol",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "B",
             "rarity": "common",
             "type": "Creature \u2014 Eldrazi",
@@ -4689,7 +4689,7 @@
         },
         {
             "card_name": "Speakeasy Brokers",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "B",
             "rarity": "common",
             "type": "Creature \u2014 Human Rogue",
@@ -4710,7 +4710,7 @@
         },
         {
             "card_name": "Spill the Beans",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "U",
             "rarity": "common",
             "type": "Instant",
@@ -4731,7 +4731,7 @@
         },
         {
             "card_name": "Spindly Nexus",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "rare",
             "type": "Land",
@@ -4752,7 +4752,7 @@
         },
         {
             "card_name": "Starbreaker Juvenile",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "G",
             "rarity": "common",
             "type": "Creature \u2014 Horror",
@@ -4773,7 +4773,7 @@
         },
         {
             "card_name": "Stark Mausoleum",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "rare",
             "type": "Land",
@@ -4794,7 +4794,7 @@
         },
         {
             "card_name": "Startouched Acolyte",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "B",
             "rarity": "common",
             "type": "Creature \u2014 Human Cleric",
@@ -4815,7 +4815,7 @@
         },
         {
             "card_name": "Startouched Analyst",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "U",
             "rarity": "common",
             "type": "Creature \u2014 Human Scientist",
@@ -4836,7 +4836,7 @@
         },
         {
             "card_name": "Startouched Arborist",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "G",
             "rarity": "common",
             "type": "Creature \u2014 Human Druid",
@@ -4857,7 +4857,7 @@
         },
         {
             "card_name": "Startouched Epigone",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "R",
             "rarity": "common",
             "type": "Creature \u2014 Human Warlock",
@@ -4878,7 +4878,7 @@
         },
         {
             "card_name": "Startouched Reverend",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "W",
             "rarity": "common",
             "type": "Creature \u2014 Human Cleric",
@@ -4899,7 +4899,7 @@
         },
         {
             "card_name": "Steelsoul Foundry",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag staple\n!tag playable",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag staple\n!tag playable",
             "color": "R",
             "rarity": "uncommon",
             "type": "Artifact",
@@ -4920,7 +4920,7 @@
         },
         {
             "card_name": "Steelsuit Consultant",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag cube\n!tag playable",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag cube\n!tag playable",
             "color": "R",
             "rarity": "common",
             "type": "Creature \u2014 Orc Artificer",
@@ -4941,7 +4941,7 @@
         },
         {
             "card_name": "Stelver, the Eyes and Ears",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag staple\n!tag playable",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag staple\n!tag playable",
             "color": "UG",
             "rarity": "rare",
             "type": "Legendary Creature \u2014 Human Detective",
@@ -4962,7 +4962,7 @@
         },
         {
             "card_name": "Streetway Incursion",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "G",
             "rarity": "common",
             "type": "Sorcery",
@@ -4983,7 +4983,7 @@
         },
         {
             "card_name": "Strike Suppressor",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag playable",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag playable",
             "color": "B",
             "rarity": "rare",
             "type": "Artifact Creature \u2014 Construct Advisor",
@@ -5004,7 +5004,7 @@
         },
         {
             "card_name": "Stylla, Opulent Paragon",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag playable",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag playable",
             "color": "WB",
             "rarity": "rare",
             "type": "Legendary Creature \u2014 Human Noble",
@@ -5025,7 +5025,7 @@
         },
         {
             "card_name": "Submerged Citadel",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "rare",
             "type": "Land",
@@ -5046,7 +5046,7 @@
         },
         {
             "card_name": "Subsume Reality",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag staple\n!tag playable",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag staple\n!tag playable",
             "color": "WU",
             "rarity": "uncommon",
             "type": "Instant",
@@ -5067,7 +5067,7 @@
         },
         {
             "card_name": "Supreme Desecrator",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "rare",
             "type": "Creature \u2014 Eldrazi",
@@ -5088,7 +5088,7 @@
         },
         {
             "card_name": "Swamp_SGP",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag staple\n!tag playable",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag staple\n!tag playable",
             "color": "",
             "rarity": "basic",
             "type": "Basic Land \u2014 Swamp",
@@ -5109,7 +5109,7 @@
         },
         {
             "card_name": "Swamp Eldritch",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "basic",
             "type": "Basic Land \u2014 Swamp",
@@ -5130,7 +5130,7 @@
         },
         {
             "card_name": "Taken by the Storm",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "U",
             "rarity": "common",
             "type": "Instant",
@@ -5151,7 +5151,7 @@
         },
         {
             "card_name": "Task Force Operatives",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "U",
             "rarity": "common",
             "type": "Creature \u2014 Human Detective",
@@ -5172,7 +5172,7 @@
         },
         {
             "card_name": "Tendrils in the Loch",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "B",
             "rarity": "uncommon",
             "type": "Sorcery",
@@ -5193,7 +5193,7 @@
         },
         {
             "card_name": "The West District Hangar",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag playable",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag playable",
             "color": "R",
             "rarity": "rare",
             "type": "Legendary Artifact",
@@ -5214,7 +5214,7 @@
         },
         {
             "card_name": "The West District Union",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag cube\n!tag staple\n!tag playable",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag cube\n!tag staple\n!tag playable",
             "color": "WG",
             "rarity": "mythic",
             "type": "Legendary Creature \u2014 Human Citizen",
@@ -5235,7 +5235,7 @@
         },
         {
             "card_name": "Thoughtscraper",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag staple\n!tag playable",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag staple\n!tag playable",
             "color": "",
             "rarity": "rare",
             "type": "Creature \u2014 Eldrazi",
@@ -5256,7 +5256,7 @@
         },
         {
             "card_name": "Three-Eye Observer",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "uncommon",
             "type": "Creature \u2014 Eldrazi",
@@ -5277,7 +5277,7 @@
         },
         {
             "card_name": "Timely Intervention",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "W",
             "rarity": "common",
             "type": "Instant",
@@ -5298,7 +5298,7 @@
         },
         {
             "card_name": "Titan's Effigy",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "uncommon",
             "type": "Creature \u2014 Eldrazi",
@@ -5319,7 +5319,7 @@
         },
         {
             "card_name": "Tormented Eulogist",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "R",
             "rarity": "uncommon",
             "type": "Creature \u2014 Human Bard",
@@ -5340,7 +5340,7 @@
         },
         {
             "card_name": "Torvinald, Iron Eminence",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "W",
             "rarity": "mythic",
             "type": "Legendary Artifact Creature \u2014 Construct",
@@ -5361,7 +5361,7 @@
         },
         {
             "card_name": "Ulamog, the Earth Engulfed",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "mythic",
             "type": "Legendary Creature \u2014 Eldrazi",
@@ -5382,7 +5382,7 @@
         },
         {
             "card_name": "Ulamog's Augur",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "rare",
             "type": "Creature \u2014 Eldrazi",
@@ -5403,7 +5403,7 @@
         },
         {
             "card_name": "Unethical Enhancements",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "G",
             "rarity": "common",
             "type": "Instant",
@@ -5424,7 +5424,7 @@
         },
         {
             "card_name": "Unnatural Torment",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "B",
             "rarity": "uncommon",
             "type": "Sorcery",
@@ -5445,7 +5445,7 @@
         },
         {
             "card_name": "Unsettling Showman",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "B",
             "rarity": "uncommon",
             "type": "Creature \u2014 Human Bard",
@@ -5466,7 +5466,7 @@
         },
         {
             "card_name": "Unwelcome Tenant",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "B",
             "rarity": "common",
             "type": "Creature \u2014 Eldrazi",
@@ -5487,7 +5487,7 @@
         },
         {
             "card_name": "Vile Reef Inquisitor",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag staple\n!tag playable",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag staple\n!tag playable",
             "color": "B",
             "rarity": "mythic",
             "type": "Creature \u2014 Human Detective",
@@ -5508,7 +5508,7 @@
         },
         {
             "card_name": "Village Steeples",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "common",
             "type": "Land",
@@ -5529,7 +5529,7 @@
         },
         {
             "card_name": "Vintage Fanatic",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "W",
             "rarity": "uncommon",
             "type": "Creature \u2014 Human Noble",
@@ -5550,7 +5550,7 @@
         },
         {
             "card_name": "Voices in the Mist",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "G",
             "rarity": "uncommon",
             "type": "Creature \u2014 Eldrazi Hydra",
@@ -5571,7 +5571,7 @@
         },
         {
             "card_name": "Void Empyrean",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "uncommon",
             "type": "Creature \u2014 Eldrazi",
@@ -5592,7 +5592,7 @@
         },
         {
             "card_name": "Volunteer Firewatch",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "W",
             "rarity": "common",
             "type": "Creature \u2014 Human",
@@ -5613,7 +5613,7 @@
         },
         {
             "card_name": "Warcurse Ruminant",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag playable",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag playable",
             "color": "R",
             "rarity": "common",
             "type": "Artifact Creature \u2014 Construct",
@@ -5634,7 +5634,7 @@
         },
         {
             "card_name": "Warpwire Chassis",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag cube",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag cube",
             "color": "W",
             "rarity": "uncommon",
             "type": "Artifact \u2014 Equipment",
@@ -5655,7 +5655,7 @@
         },
         {
             "card_name": "Wastes",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag playable",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag playable",
             "color": "",
             "rarity": "basic",
             "type": "Basic Land",
@@ -5676,7 +5676,7 @@
         },
         {
             "card_name": "Watchman of the Deep",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "U",
             "rarity": "uncommon",
             "type": "Creature \u2014 Human Soldier",
@@ -5697,7 +5697,7 @@
         },
         {
             "card_name": "What Remains of Frossenhold",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag playable",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag playable",
             "color": "",
             "rarity": "rare",
             "type": "Land",
@@ -5718,7 +5718,7 @@
         },
         {
             "card_name": "Willbreaker Lance",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "R",
             "rarity": "uncommon",
             "type": "Artifact \u2014 Equipment",
@@ -5739,7 +5739,7 @@
         },
         {
             "card_name": "Wiped Clean",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "U",
             "rarity": "uncommon",
             "type": "Enchantment \u2014 Aura",
@@ -5760,7 +5760,7 @@
         },
         {
             "card_name": "Wreckage Inquisitors",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag cube\n!tag staple\n!tag playable",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag cube\n!tag staple\n!tag playable",
             "color": "G",
             "rarity": "common",
             "type": "Creature \u2014 Human Detective",
@@ -5781,7 +5781,7 @@
         },
         {
             "card_name": "Writheform",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "U",
             "rarity": "uncommon",
             "type": "Instant",
@@ -5802,7 +5802,7 @@
         },
         {
             "card_name": "Writhing Shepherd",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "RG",
             "rarity": "uncommon",
             "type": "Creature \u2014 Eldrazi",
@@ -5823,7 +5823,7 @@
         },
         {
             "card_name": "Yestergrove Relic",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "G",
             "rarity": "uncommon",
             "type": "Artifact Creature \u2014 Construct",
@@ -5844,7 +5844,7 @@
         },
         {
             "card_name": "Zaila, Her Will Be Done",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag playable",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag playable",
             "color": "WU",
             "rarity": "mythic",
             "type": "Legendary Planeswalker \u2014 Zaila",
@@ -5865,7 +5865,7 @@
         },
         {
             "card_name": "Zaila's Arbiter",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag staple\n!tag playable",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag staple\n!tag playable",
             "color": "",
             "rarity": "rare",
             "type": "Creature \u2014 Eldrazi Angel",
@@ -5886,7 +5886,7 @@
         },
         {
             "card_name": "Zaila's Willbender",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "W",
             "rarity": "common",
             "type": "Creature \u2014 Horror Soldier",
@@ -5907,7 +5907,7 @@
         },
         {
             "card_name": "Zeppelin Disaster",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag cube\n!tag staple\n!tag playable",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag cube\n!tag staple\n!tag playable",
             "color": "W",
             "rarity": "common",
             "type": "Sorcery",
@@ -5928,7 +5928,7 @@
         },
         {
             "card_name": "Curious Botanist_PRO_SGP",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag staple\n!tag playable\n!tag promo",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag staple\n!tag playable\n!tag promo",
             "color": "G",
             "rarity": "special",
             "type": "Artifact Creature \u2014 Construct",
@@ -5949,7 +5949,7 @@
         },
         {
             "card_name": "Fade_PRO_SGP",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag staple\n!tag playable\n!tag promo",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag staple\n!tag playable\n!tag promo",
             "color": "U",
             "rarity": "special",
             "type": "Instant",
@@ -5970,7 +5970,7 @@
         },
         {
             "card_name": "Gloamveil Trackers_PRO_SGP",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag staple\n!tag playable\n!tag promo",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag staple\n!tag playable\n!tag promo",
             "color": "G",
             "rarity": "special",
             "type": "Creature \u2014 Human Dog Detective",
@@ -5991,7 +5991,7 @@
         },
         {
             "card_name": "Insatiate Slasher_PRO_SGP",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag staple\n!tag playable\n!tag promo",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag staple\n!tag playable\n!tag promo",
             "color": "B",
             "rarity": "special",
             "type": "Creature \u2014 Vampire Assassin",
@@ -6012,7 +6012,7 @@
         },
         {
             "card_name": "Justiciar V_PRO_SGP",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag playable\n!tag promo",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag playable\n!tag promo",
             "color": "WR",
             "rarity": "special",
             "type": "Artifact Creature \u2014 Golem Soldier",
@@ -6033,7 +6033,7 @@
         },
         {
             "card_name": "Never Seen Again_PRO_SGP",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag staple\n!tag playable\n!tag promo",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag staple\n!tag playable\n!tag promo",
             "color": "W",
             "rarity": "special",
             "type": "Sorcery",
@@ -6054,7 +6054,7 @@
         },
         {
             "card_name": "Something in the Soil_PRO_SGP",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag staple\n!tag playable\n!tag promo",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag staple\n!tag playable\n!tag promo",
             "color": "BG",
             "rarity": "special",
             "type": "Sorcery",
@@ -6075,7 +6075,7 @@
         },
         {
             "card_name": "Subsume Reality_PRO_SGP",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase\n!tag staple\n!tag playable\n!tag promo",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase\n!tag staple\n!tag playable\n!tag promo",
             "color": "WU",
             "rarity": "special",
             "type": "Instant",
@@ -6096,7 +6096,7 @@
         },
         {
             "card_name": "Clue SGP",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "common",
             "type": "Token Artifact - Clue",
@@ -6117,7 +6117,7 @@
         },
         {
             "card_name": "colorless Construct 11SGP",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "common",
             "type": "Token Artifact Creature - Construct",
@@ -6138,7 +6138,7 @@
         },
         {
             "card_name": "colorless Eldrazi Scion 11SGP",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "common",
             "type": "Token Creature - Eldrazi Scion",
@@ -6159,7 +6159,7 @@
         },
         {
             "card_name": "Treasure SGP",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "common",
             "type": "Token Artifact - Treasure",
@@ -6180,7 +6180,7 @@
         },
         {
             "card_name": "black Warlock 21SGP",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "B",
             "rarity": "common",
             "type": "Token Creature - Warlock",
@@ -6201,7 +6201,7 @@
         },
         {
             "card_name": "colorless Eldrazi 1010SGP",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "common",
             "type": "Token Creature - Eldrazi",
@@ -6222,7 +6222,7 @@
         },
         {
             "card_name": "blue Jellyfish Horror SGP",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "U",
             "rarity": "common",
             "type": "Token Creature - Jellyfish Horror",
@@ -6243,7 +6243,7 @@
         },
         {
             "card_name": "white Bird 11SGP",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "W",
             "rarity": "common",
             "type": "Token Creature - Bird",
@@ -6264,7 +6264,7 @@
         },
         {
             "card_name": "blue Illusion 11SGP",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "U",
             "rarity": "common",
             "type": "Token Creature - Illusion",
@@ -6285,7 +6285,7 @@
         },
         {
             "card_name": "green Ooze SGP",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "G",
             "rarity": "common",
             "type": "Token Creature - Ooze",
@@ -6306,7 +6306,7 @@
         },
         {
             "card_name": "Copy SGP",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "common",
             "type": "Token",
@@ -6327,7 +6327,7 @@
         },
         {
             "card_name": "colorless Eldrazi Angel 44SGP",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "common",
             "type": "Token Creature - Eldrazi Angel",
@@ -6348,7 +6348,7 @@
         },
         {
             "card_name": "white Human 11SGP",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "W",
             "rarity": "common",
             "type": "Token Creature - Human",
@@ -6369,7 +6369,7 @@
         },
         {
             "card_name": "white and black Human Bard 22SGP",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "WB",
             "rarity": "common",
             "type": "Token Creature - Human Bard",
@@ -6390,7 +6390,7 @@
         },
         {
             "card_name": "colorless Construct 00SGP",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "common",
             "type": "Token Artifact Creature - Construct",
@@ -6411,7 +6411,7 @@
         },
         {
             "card_name": "colorless Thopter 11SGP",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "common",
             "type": "Token Artifact Creature - Thopter",
@@ -6432,7 +6432,7 @@
         },
         {
             "card_name": "colorless Eldrazi 32SGP",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "common",
             "type": "Token Creature - Eldrazi",
@@ -6453,7 +6453,7 @@
         },
         {
             "card_name": "Nowhere SGP",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "common",
             "type": "Token Land",
@@ -6474,7 +6474,7 @@
         },
         {
             "card_name": "colorless Golem 44SGP",
-            "notes": "\n!tag eternal\n!tag standard\n!tag planechase",
+            "notes": "\n!tag eternal\n!tag future\n!tag standard\n!tag planechase",
             "color": "",
             "rarity": "common",
             "type": "Token Artifact Creature - Golem",

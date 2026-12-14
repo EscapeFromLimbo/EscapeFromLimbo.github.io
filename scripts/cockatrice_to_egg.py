@@ -356,6 +356,8 @@ def pull_all_images(play_rate_table, signature_table):
 	for i in range(num_sets):
 		print(f"Writing json for {setcodes[i]}")
 		formatstring = "eternal"
+		if i < 7:
+			formatstring += ",future"
 		if i < 8:
 			formatstring += ",standard,planechase"
 		else:

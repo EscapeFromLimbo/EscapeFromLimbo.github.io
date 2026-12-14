@@ -212,7 +212,7 @@ for code in set_codes:
 			raw['version'] = new_version
 
 	#CE: trims border radius of images
-	if raw['trimmed'] == 'n':
+	if 'trimmed' in raw and raw['trimmed'] == 'n':
 		raw['trimmed'] = 'y'
 		card_edge_trimmer.batch_process_images(code)
 
