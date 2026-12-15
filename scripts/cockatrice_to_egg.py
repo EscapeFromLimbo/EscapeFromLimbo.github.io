@@ -39,7 +39,7 @@ def pull_all_images(play_rate_table, signature_table):
 	#print(s)
 	#print(r.encoding)
 	allsets = requests.get(jsonurl).json()
-
+	#https://raw.githubusercontent.com/cajunwritescode/Revolution/refs/heads/main/img/POP2/119.jpg
 	tokenurl = "https://raw.githubusercontent.com/cajunwritescode/Revolution/refs/heads/main/tokens.xml"
 	r = requests.get(tokenurl)
 	#print(str(r.content))
